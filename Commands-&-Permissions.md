@@ -1,4 +1,4 @@
-## Commands
+# Commands
 
 | Command                                      | Description                                                                                                  | Permission                    |
 |:---------------------------------------------|:-------------------------------------------------------------------------------------------------------------|:------------------------------|
@@ -11,7 +11,7 @@
 | `/forcefield strength [<number>] [<player>]` | Sets the strength of the forcefield                                                                          | `forcefield.command.strength` |
 | `/forcefield special [<special>] [<player>]` | Toggles special forcefields                                                                                  | `forcefield.command.special`  |
 
-## Permissions
+# Permissions
 
 | Permission                    | Description                                                                                     | Default |
 |:------------------------------|:------------------------------------------------------------------------------------------------|:--------|
