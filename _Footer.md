@@ -13,9 +13,9 @@
 [starsImg]: https://img.shields.io/github/stars/srnyx/forcefield?color=ffff00&label=Stars&logo=github&logoColor=ffff00
 [stars]: https://github.com/srnyx/forcefield/stargazers
 
-> © 2022 **srnyx**  
+> © 2022 **[srnyx](https://srnyx.xyz)**  
 > Thank you for using my plugin
 >
-> **[Website]** | **[Modrinth]** | **[Polymart]** | **[Spigot]** | **[Bukkit]**
+> **[Modrinth]** | **[Polymart]** | **[Spigot]** | **[Bukkit]**
 > 
 > [![discordImg]][discord] [![issuesImg]][issues] [![starsImg]][stars]
