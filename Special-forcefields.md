@@ -4,6 +4,6 @@
 | `TORNADO`          | Entities will be spun around the player (revolve around the player)  | The direction of the tornado will switch  | `forcefield.special.TORNADO` |
 | `PICKUP`           | Entities will be "held" in front of the player, `radius` blocks away | Entities will be "held" behind the player | `forcefield.special.PICKUP`  |
 
-# Demonstrations
+# Showcases
 
 *Coming soon!*
