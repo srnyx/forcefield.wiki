@@ -1,4 +1,4 @@
-**WARNING:** You probably do NOT want to do this! This feature was just made for fun! IT **WILL** DESTROY YOUR SERVER!
+### WARNING: You probably do NOT want to do this! This feature was just made for fun! IT **WILL** DESTROY YOUR SERVER!
 
 **Don't believe me?** Watch this showcase of the blocks forcefield in action:
 
