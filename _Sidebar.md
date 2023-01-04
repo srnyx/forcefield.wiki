@@ -7,5 +7,5 @@
   - [[Commands|Commands and Permissions#commands]]
   - [[Permissions|Commands and Permissions#permissions]]
 - **[[Special forcefields]]**
-  - [[Demonstrations|Special forcefields#demonstrations]]
+  - [[Showcases|Special forcefields#showcases]]
 - **[[Enabling forcefields for blocks]]**
