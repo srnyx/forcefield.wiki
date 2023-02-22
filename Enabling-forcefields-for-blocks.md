@@ -3,6 +3,7 @@
 **Don't believe me?** Watch this showcase of the blocks forcefield in action:
 
 ![Showcase](https://us-east-1.tixte.net/uploads/media.srnyx.xyz/java_4am7Q8uF75.gif)
+*Not loading? Click [here](https://media.srnyx.xyz/java_4am7Q8uF75)*
 
 *Some reason the GIF isn't loading on some occasions. So just view it here if it doesn't show up: https://media.srnyx.xyz/java_4am7Q8uF75*
 
