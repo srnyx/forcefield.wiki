@@ -5,8 +5,6 @@
 ![Showcase](https://us-east-1.tixte.net/uploads/media.srnyx.xyz/java_4am7Q8uF75.gif)
 *Not loading? Click [here](https://media.srnyx.xyz/java_4am7Q8uF75)*
 
-*Some reason the GIF isn't loading on some occasions. So just view it here if it doesn't show up: https://media.srnyx.xyz/java_4am7Q8uF75*
-
 Anyway, assuming you've read the numerous warnings I've given you, here is how to fully enable the blocks forcefield:
 
 1. Give anyone you want to be able to use the blocks feature the `forcefield.command.blocks` permission
