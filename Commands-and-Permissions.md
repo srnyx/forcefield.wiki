@@ -24,6 +24,6 @@
 | `forcefield.command.inverse`  | `/forcefield inverse`                                                                           | `op`    |
 | `forcefield.command.special`  | `/forcefield special`                                                                           | `op`    |
 | `forcefield.command.mobs`     | `/forcefield mobs`                                                                              | `op`    |
-| `forcefield.command.blocks`   | `/forcefield blocks` (**[Enabling the blocks forcefield](#enabling-the-blocks-forcefield)**)    | `false` |
+| `forcefield.command.blocks`   | `/forcefield blocks` (**[Enabling forcefields for blocks](https://github.com/srnyx/forcefield/wiki/Enabling-forcefields-for-blocks)**)    | `false` |
 | `forcefield.command.radius`   | `/forcefield radius`                                                                            | `op`    |
 | `forcefield.command.strength` | `/forcefield strength`                                                                          | `op`    |
