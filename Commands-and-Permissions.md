@@ -6,7 +6,7 @@
 | `/forcefield [toggle] [on/off] [<player>]`   | Toggles forcefield on/off                                                                                    | `forcefield.command.toggle`   |
 | `/forcefield inverse [on/off] [<player>]`    | Toggles inverse forcefield on/off                                                                            | `forcefield.command.inverse`  |
 | `/forcefield mobs [on/off] [<player>]`       | Toggles forcefield on/off for mobs                                                                           | `forcefield.command.mobs`     |
-| `/forcefield blocks [on/off] [<player>]`     | Toggles forcefield on/off for blocks (**[Enabling the blocks forcefield](#enabling-the-blocks-forcefield)**) | `forcefield.command.blocks`   |
+| `/forcefield blocks [on/off] [<player>]`     | Toggles forcefield on/off for blocks (**[Enabling forcefields for blocks](https://github.com/srnyx/forcefield/wiki/Enabling-forcefields-for-blocks)**) | `forcefield.command.blocks`   |
 | `/forcefield radius [<number>] [<player>]`   | Sets the radius of the forcefield                                                                            | `forcefield.command.radius`   |
 | `/forcefield strength [<number>] [<player>]` | Sets the strength of the forcefield                                                                          | `forcefield.command.strength` |
 | `/forcefield special [<special>] [<player>]` | Toggles special forcefields                                                                                  | `forcefield.command.special`  |
