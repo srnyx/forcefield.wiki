@@ -2,8 +2,8 @@
 
 **Don't believe me?** Watch this showcase of the blocks forcefield in action:
 
-![Showcase](https://us-east-1.tixte.net/uploads/media.srnyx.xyz/java_4am7Q8uF75.gif)
-*Not loading? Click [here](https://media.srnyx.xyz/java_4am7Q8uF75)*
+![Showcase](https://us-east-1.tixte.net/uploads/srnyx-needs.to-sleep.xyz/ForceField.gif)
+*Not loading? Click [here](https://srnyx-needs.to-sleep.xyz/ForceField.gif)*
 
 Anyway, assuming you've read the numerous warnings I've given you, here is how to fully enable the blocks forcefield:
 
